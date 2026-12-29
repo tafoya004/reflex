@@ -8,26 +8,25 @@ class Reflex < Formula
   on_macos do
     on_arm do
       url "https://github.com/tafoya004/reflex/releases/download/v#{version}/reflex-aarch64-apple-darwin.tar.gz"
-      sha256 "REPLACE_WITH_MACOS_ARM64_SHA256"
+      sha256 "eb19ba6a582b86ad1fd3d977061ef873b7c6c213a92ca65da434345de3e0c4db"
     end
     on_intel do
       url "https://github.com/tafoya004/reflex/releases/download/v#{version}/reflex-x86_64-apple-darwin.tar.gz"
-      sha256 "REPLACE_WITH_MACOS_X86_64_SHA256"
+      sha256 "90e3273ec1cebb7ff179c18b3cb229607c253b71803f2b3384cfbc999f487a60"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/tafoya004/reflex/releases/download/v#{version}/reflex-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "REPLACE_WITH_LINUX_ARM64_SHA256"
+      sha256 "2de9be33c3858808deb14f40510ddb940a5aacac590d9dd19ea6fcc2f2ebe128"
     end
     on_intel do
       url "https://github.com/tafoya004/reflex/releases/download/v#{version}/reflex-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "REPLACE_WITH_LINUX_X86_64_SHA256"
+      sha256 "e8310e5fc065a7286d62bc38a8fef429831deb0cbb03eee789fc173a926e6797"
     end
   end
 
-  # When installing `--HEAD`, build directly from source with Rust.
   depends_on "rust" => :build if build.head?
 
   def install
