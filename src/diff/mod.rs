@@ -372,13 +372,13 @@ impl DiffResult {
         if let Some(line) = self.aligned_rows[clamped].cell(pane).doc_line {
             return line;
         }
-        for row in (0..clamped).rev() {
-            if let Some(line) = self.aligned_rows[row].cell(pane).doc_line {
+        for row in self.aligned_rows[..clamped].iter().rev() {
+            if let Some(line) = row.cell(pane).doc_line {
                 return line;
             }
         }
-        for row in (clamped + 1)..self.aligned_rows.len() {
-            if let Some(line) = self.aligned_rows[row].cell(pane).doc_line {
+        for row in &self.aligned_rows[(clamped + 1)..] {
+            if let Some(line) = row.cell(pane).doc_line {
                 return line;
             }
         }
