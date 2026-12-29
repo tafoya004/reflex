@@ -1,0 +1,56 @@
+[meta]
+name = "gruvbox-dark"
+
+[borders]
+active   = "#fabd2f"
+inactive = "#504945"
+modal    = "#d3869b"
+chrome   = "#665c54"
+
+[surface]
+background   = "#282828"
+foreground   = "#ebdbb2"
+muted        = "#a89984"
+gutter_fg    = "#7c6f64"
+cursor_line  = "#32302f"
+selection_bg = "#504945"
+filler_fg    = "#3c3836"
+filler_char  = "╱"
+
+[diff]
+added_line_bg     = "#2b3823"
+added_inline_bg   = "#48632d"
+removed_line_bg   = "#422321"
+removed_inline_bg = "#872f29"
+changed_line_bg   = "#383226"
+changed_inline_bg = "#66522e"
+gutter_added      = "#b8bb26"
+gutter_removed    = "#fb4934"
+gutter_changed    = "#fabd2f"
+
+[accents]
+brand            = "#8ec07c"
+menu_bg          = "#32302f"
+menu_active_bg   = "#fabd2f"
+menu_fg          = "#ebdbb2"
+mode_normal_bg   = "#fabd2f"
+mode_insert_bg   = "#b8bb26"
+mode_visual_bg   = "#d3869b"
+mode_command_bg  = "#fe8019"
+mode_standard_bg = "#83a598"
+mode_fg          = "#1d2021"
+dirty            = "#fe8019"
+keyhint_key      = "#fabd2f"
+keyhint_label    = "#bdae93"
+
+[syntax]
+keyword     = "#fb4934"
+string      = "#b8bb26"
+comment     = "#928374"
+number      = "#d3869b"
+type_name   = "#fabd2f"
+function    = "#8ec07c"
+operator    = "#fe8019"
+constant    = "#d3869b"
+attribute   = "#83a598"
+punctuation = "#d5c4a1"

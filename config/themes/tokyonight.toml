@@ -1,0 +1,56 @@
+[meta]
+name = "tokyonight"
+
+[borders]
+active   = "#7aa2f7"
+inactive = "#3b4261"
+modal    = "#bb9af7"
+chrome   = "#565f89"
+
+[surface]
+background   = "#1a1b26"
+foreground   = "#c0caf5"
+muted        = "#737aa2"
+gutter_fg    = "#565f89"
+cursor_line  = "#24283b"
+selection_bg = "#364a82"
+filler_fg    = "#292e42"
+filler_char  = "╱"
+
+[diff]
+added_line_bg     = "#1d322c"
+added_inline_bg   = "#2b5f4b"
+removed_line_bg   = "#371f2c"
+removed_inline_bg = "#782b43"
+changed_line_bg   = "#222944"
+changed_inline_bg = "#3d59a1"
+gutter_added      = "#9ece6a"
+gutter_removed    = "#f7768e"
+gutter_changed    = "#e0af68"
+
+[accents]
+brand            = "#7dcfff"
+menu_bg          = "#1f2335"
+menu_active_bg   = "#7aa2f7"
+menu_fg          = "#c0caf5"
+mode_normal_bg   = "#7aa2f7"
+mode_insert_bg   = "#9ece6a"
+mode_visual_bg   = "#bb9af7"
+mode_command_bg  = "#e0af68"
+mode_standard_bg = "#7dcfff"
+mode_fg          = "#15161e"
+dirty            = "#e0af68"
+keyhint_key      = "#7aa2f7"
+keyhint_label    = "#a9b1d6"
+
+[syntax]
+keyword     = "#bb9af7"
+string      = "#9ece6a"
+comment     = "#565f89"
+number      = "#ff9e64"
+type_name   = "#2ac3de"
+function    = "#7aa2f7"
+operator    = "#89ddff"
+constant    = "#f7768e"
+attribute   = "#e0af68"
+punctuation = "#9aa5ce"

@@ -1,0 +1,37 @@
+# Reflex default configuration (`~/.config/reflex/reflex.toml`)
+# All keys are optional; omit any section or field to inherit defaults.
+
+[editor]
+mode = "vim"                  # "vim" (default) | "standard" (live-toggleable via [☰] menu)
+tab_width = 4
+expand_tabs = true
+line_numbers = "absolute"     # "absolute" | "relative" | "none"
+soft_wrap = false
+show_whitespace = false
+syntax_highlight = true
+confirm_quit_dirty = true
+sync_scroll = true
+
+[diff]
+compare_mode = "git_diff"     # "git_diff" | "literal" (strict line-by-line / char-by-char)
+algorithm = "histogram"       # "histogram" | "myers" | "patience"
+intra_line = "word"           # "word" | "char" | "none"
+debounce_ms = 25
+ignore_whitespace = false
+ignore_space_change = false
+ignore_case = false
+ignore_blank_lines = false
+paired_modified = true
+fold_unchanged = false
+fold_context_lines = 3
+
+[ui]
+layout = "side_by_side"       # "side_by_side" | "top_bottom" | "unified"
+border_style = "rounded"      # "rounded" | "plain" | "double" | "thick" | "none"
+show_minimap = true
+show_keyhints = true
+mouse_enabled = true
+theme = "btop-midnight"       # Bundled: btop-midnight | catppuccin-mocha | tokyonight | gruvbox-dark | nord
+
+[clipboard]
+osc52_fallback = true

@@ -1,0 +1,29 @@
+[package]
+name = "reflex"
+version = "0.1.0"
+edition = "2024"
+description = "Interactive split-screen Git diff and text editor TUI"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/tafoya004/reflex"
+homepage = "https://github.com/tafoya004/reflex"
+keywords = ["diff", "tui", "editor", "git", "ratatui"]
+categories = ["command-line-utilities", "development-tools", "text-editors"]
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = "symbols"
+opt-level = 3
+
+[dependencies]
+arboard = "3"
+clap = { version = "4", features = ["derive"] }
+crossterm = "0.29"
+imara-diff = "0.2"
+ratatui = "0.30"
+ropey = "1"
+serde = { version = "1", features = ["derive"] }
+toml = "0.9"
+unicode-segmentation = "1"
+unicode-width = "0.2"

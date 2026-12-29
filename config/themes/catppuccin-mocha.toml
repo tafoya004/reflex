@@ -1,0 +1,56 @@
+[meta]
+name = "catppuccin-mocha"
+
+[borders]
+active   = "#cba6f7"
+inactive = "#45475a"
+modal    = "#f5c2e7"
+chrome   = "#585b70"
+
+[surface]
+background   = "#181825"
+foreground   = "#cdd6f4"
+muted        = "#9399b2"
+gutter_fg    = "#6c7086"
+cursor_line  = "#242538"
+selection_bg = "#45475a"
+filler_fg    = "#313244"
+filler_char  = "╱"
+
+[diff]
+added_line_bg     = "#1c3329"
+added_inline_bg   = "#2f6b4f"
+removed_line_bg   = "#3b1d2b"
+removed_inline_bg = "#803047"
+changed_line_bg   = "#282640"
+changed_inline_bg = "#4f4775"
+gutter_added      = "#a6e3a1"
+gutter_removed    = "#f38ba8"
+gutter_changed    = "#fab387"
+
+[accents]
+brand            = "#f5c2e7"
+menu_bg          = "#1e1e2e"
+menu_active_bg   = "#cba6f7"
+menu_fg          = "#cdd6f4"
+mode_normal_bg   = "#cba6f7"
+mode_insert_bg   = "#a6e3a1"
+mode_visual_bg   = "#f5c2e7"
+mode_command_bg  = "#fab387"
+mode_standard_bg = "#89b4fa"
+mode_fg          = "#11111b"
+dirty            = "#f9e2af"
+keyhint_key      = "#cba6f7"
+keyhint_label    = "#a6adc8"
+
+[syntax]
+keyword     = "#cba6f7"
+string      = "#a6e3a1"
+comment     = "#6c7086"
+number      = "#fab387"
+type_name   = "#f9e2af"
+function    = "#89b4fa"
+operator    = "#94e2d5"
+constant    = "#f38ba8"
+attribute   = "#74c7ec"
+punctuation = "#bac2de"

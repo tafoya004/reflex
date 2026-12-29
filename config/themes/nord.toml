@@ -1,0 +1,56 @@
+[meta]
+name = "nord"
+
+[borders]
+active   = "#88c0d0"
+inactive = "#4c566a"
+modal    = "#b48ead"
+chrome   = "#434c5e"
+
+[surface]
+background   = "#2e3440"
+foreground   = "#eceff4"
+muted        = "#9aa5b8"
+gutter_fg    = "#616e88"
+cursor_line  = "#3b4252"
+selection_bg = "#4c566a"
+filler_fg    = "#434c5e"
+filler_char  = "╱"
+
+[diff]
+added_line_bg     = "#2c3e36"
+added_inline_bg   = "#446e55"
+removed_line_bg   = "#432c33"
+removed_inline_bg = "#873f4b"
+changed_line_bg   = "#343d52"
+changed_inline_bg = "#4f6282"
+gutter_added      = "#a3be8c"
+gutter_removed    = "#bf616a"
+gutter_changed    = "#ebcb8b"
+
+[accents]
+brand            = "#8fbcbb"
+menu_bg          = "#3b4252"
+menu_active_bg   = "#88c0d0"
+menu_fg          = "#eceff4"
+mode_normal_bg   = "#88c0d0"
+mode_insert_bg   = "#a3be8c"
+mode_visual_bg   = "#b48ead"
+mode_command_bg  = "#ebcb8b"
+mode_standard_bg = "#81a1c1"
+mode_fg          = "#2e3440"
+dirty            = "#ebcb8b"
+keyhint_key      = "#88c0d0"
+keyhint_label    = "#d8dee9"
+
+[syntax]
+keyword     = "#81a1c1"
+string      = "#a3be8c"
+comment     = "#616e88"
+number      = "#b48ead"
+type_name   = "#8fbcbb"
+function    = "#88c0d0"
+operator    = "#81a1c1"
+constant    = "#d08770"
+attribute   = "#ebcb8b"
+punctuation = "#d8dee9"
